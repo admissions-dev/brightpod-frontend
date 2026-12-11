@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BrightPod Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<header>
+  <h1>BrightPod admin</h1>
+  <nav>
+    <button type="button" id="tab-admissions" aria-pressed="true">Admissions <span id="n-admissions"></span></button>
+    <button type="button" id="tab-enquiries" aria-pressed="false">Enquiries <span id="n-enquiries"></span></button>
+  </nav>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search name, mobile, reg. no." aria-label="Search">
+    <select id="statusFilter" aria-label="Filter by status"></select>
+    <a id="csv" href="/api/admin/export/admissions.csv">Download Excel (CSV)</a>
+  </div>
+</header>
+<main>
+  <p id="msg" role="status"></p>
+  <div class="scroll"><table id="table"><thead></thead><tbody></tbody></table></div>
+</main>
+
+<dialog id="detail">
+  <div class="dlg-head"><h2 id="dlg-title"></h2><button type="button" id="dlg-close" aria-label="Close">×</button></div>
+  <dl id="dlg-list"></dl>
+  <label class="notes">Internal notes<textarea id="dlg-notes" rows="3" maxlength="1000"></textarea></label>
+  <div class="dlg-actions">
+    <select id="dlg-status" aria-label="Status"></select>
+    <button type="button" id="dlg-save">Save</button>
+    <button type="button" id="dlg-print">Print</button>
+    <button type="button" id="dlg-delete" class="danger">Delete</button>
+  </div>
+</dialog>
+<script src="/js/config.js"></script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
