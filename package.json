@@ -1,0 +1,12 @@
+{
+  "name": "brightpod-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BrightPod Preschool & Academy website (static frontend)",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
