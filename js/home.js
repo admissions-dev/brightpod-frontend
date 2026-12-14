@@ -26,7 +26,7 @@
     var prog=document.getElementById('g').value,btn=e.target.querySelector('button'),fe=document.getElementById('fe');
     fe.textContent='';btn.disabled=true;btn.textContent='Sending…';
     BP.postJSON('/api/enquiries',{type:'enquiry',name:n,mobile:p,programme:prog}).then(function(){
-      document.getElementById('tmsg').textContent='Thank you, '+n+'. A counsellor will call you about '+prog+'.';
+      document.getElementById('tmsg').textContent='Thank you, '+n+'. A counsellor will connect with you.';
       document.getElementById('form').classList.add('hidden');
       document.getElementById('thanks').classList.remove('hidden');
     },function(err){fe.textContent=err.message;btn.disabled=false;btn.textContent='Send enquiry'});
