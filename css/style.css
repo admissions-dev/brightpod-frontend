@@ -21,7 +21,7 @@ section{padding:4.5rem 0}
 header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.6rem;padding-bottom:.6rem}
 .brand{display:flex;align-items:center;gap:.6rem;font:800 1.25rem var(--display);color:var(--navy);text-decoration:none}
-.brand img{width:44px;height:44px;border-radius:50%;background:#fff}
+.brand img{display:block;width:auto;height:56px;padding:4px 8px;border-radius:14px;background:#fff}
 nav{display:flex;gap:1.25rem;align-items:center}
 nav a{text-decoration:none;font-weight:700;color:var(--text)}
 @media (max-width:720px){nav a.l{display:none}}
@@ -97,7 +97,7 @@ input[type=email],input[type=date],textarea{font:400 1rem var(--body);padding:.7
 input[readonly]{opacity:.75}
 textarea{resize:vertical}
 .nav-cta{padding:.55rem 1.2rem;box-shadow:0 3px 0 #c21d73}
-@media (max-width:480px){.brand{font-size:1.05rem}.brand img{width:36px;height:36px}.nav-cta{padding:.5rem .9rem;font-size:.95rem}nav{gap:.6rem}}
+@media (max-width:480px){.brand img{height:46px;padding:3px 6px}.nav-cta{padding:.5rem .9rem;font-size:.95rem}nav{gap:.6rem}}
 .hero-btns{margin:1.25rem 0 0}
 .fee-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .prog.fee{border-top:10px solid var(--c)}
@@ -145,3 +145,4 @@ form.apply-form{max-width:860px;gap:1.5rem}
 .tuition h3{margin:0 0 .25rem}.tuition .time{margin:0;font:800 1.3rem var(--display);color:var(--navy)}
 .chip-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
 .chip-row span{background:var(--c);color:#fff;font-weight:800;padding:.35rem .95rem;border-radius:999px}
+@media (max-width:370px){header.top .wrap{gap:.5rem}.brand img{height:36px;padding:2px 4px}.nav-cta{white-space:nowrap}.tg{flex:none}}
