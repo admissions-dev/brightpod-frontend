@@ -1,7 +1,7 @@
 (function(){
   var info={1:["Playschool & Daycare","A gentle, play-led start for children from 2 years, with daycare for the same ages.",0],
             2:["Nursery & Daycare","Letters, numbers and art for children from 3 years, with daycare for the same ages.",1],
-            3:["Evening Tuition","Mathematics, English and Science for Standards 8, 9 and 10, 6:00 PM to 8:00 PM daily.",3]};
+            3:["Evening Tuition","Mathematics, English and Science for Standards 8, 9 and 10, 6:00 PM to 8:00 PM, Monday to Saturday.",3]};
   var scale={1:.55,2:.8,3:1},count={1:4,2:7,3:10};
   var leaves=document.querySelectorAll('.leaf'),tree=document.getElementById('tree'),res=document.getElementById('result'),progs=document.querySelectorAll('.prog');
   var map={1:[1,3],2:[2,3],3:[4]};
