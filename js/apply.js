@@ -239,7 +239,7 @@
       });
       var s = S.schedules.filter(function (x) { return x.name === (f.querySelector("input[name=schedule]:checked") || {}).value; })[0];
       document.getElementById("fee-summary").textContent = s
-        ? "Timing: " + s.name + ", " + s.time + "."
+        ? "Timing: " + (s.label || s.name) + ", " + s.time + "."
         : "Choose a programme to see its timings.";
     });
 
@@ -320,7 +320,7 @@
     d.querySelector(".regno strong").textContent = res.regNo;
     var rows = [
       ["Child", data.childName], ["Programme", data.programme],
-      ["Schedule", s.name ? s.name + ", " + s.time : data.schedule],
+      ["Schedule", s.name ? (s.label || s.name) + ", " + s.time : data.schedule],
       ["Joining date", data.joiningDate]
     ];
     var dl = d.querySelector(".ack-list");
